@@ -6,18 +6,24 @@ His focus is LLMOps, LLM FinOps, evaluation and evidence-first AI governance (EU
 
 ## Profile
 
-- [Profile (English)](https://alebgl77.github.io/): entity page with open-source work, upstream contributions, consulting scope and FAQ
+- [Profile (English)](https://alebgl77.github.io/): profile page with selected projects, upstream contributions, consulting scope and FAQ
 - [Profil (français)](https://alebgl77.github.io/fr/): French version of the profile page
 - [Perfil (español)](https://alebgl77.github.io/es/): Spanish version of the profile page
 - [beguel.com](https://beguel.com/): website of Alexandre Beguel
 - [LinkedIn](https://www.linkedin.com/in/beguel/): professional profile
 - [GitHub](https://github.com/alebgl77): source code of the projects below
 
-## Reproducible studies
+## Merged contributions
 
-- [VerifyLoop](https://alebgl77.github.io/VerifyLoop/) — Three coding agents solved six JavaScript tasks each. In a separate seeded experiment, smoke tests missed all 18 injected regressions, and the full suite caught all 18 with or without VerifyLoop. [Data and replay](https://github.com/alebgl77/VerifyLoop/tree/main/study).
+- [OpenTelemetry GenAI #516](https://github.com/open-telemetry/semantic-conventions-genai/pull/516) documents how to record token counts on fetch_response spans when the response includes them, without counting the original generation twice in usage metrics.
+- Grafana plugin-tools uses [Node.js 24 in new plugin scaffolds](https://github.com/grafana/plugin-tools/pull/2830) and includes [commit signing instructions](https://github.com/grafana/plugin-tools/pull/2841).
+- [LangChain OpenWiki #818](https://github.com/langchain-ai/openwiki/pull/818) adds Mistral as a model provider.
+- [LibreChat #15046](https://github.com/LibreChat-AI/LibreChat/pull/15046) documents portable paths for agent sources and aligns CLAUDE.md and AGENTS.md guidance on authentication caching.
 
-## Open-source projects
+## Selected projects
+
+- [VerifyLoop](https://github.com/alebgl77/VerifyLoop) runs project checks automatically, requests corrections after failures and prevents validation if an agent weakens protected acceptance criteria. In the [pilot](https://alebgl77.github.io/VerifyLoop/), three coding agents each solved six tasks on their first attempt. All 18 original solutions passed, so the study showed no improvement in the initial pass rate. One regression was deliberately introduced per solution. Smoke tests missed all 18. The full suite detected all 18 both via npm alone and via VerifyLoop. The simulated hook issued 18 correction requests. The study did not test repairs. [Data and replay](https://github.com/alebgl77/VerifyLoop/tree/main/study).
+- [AI Factory](https://github.com/alebgl77/ai-factory) lets teams track agent tasks, review decisions that require human approval and compare model routing and token costs. The [3D demo](https://alebgl77.github.io/ai-factory/?lang=en) runs on fictional data. Teams can host a private pilot.
 
 - [grafana-llmops-forge](https://github.com/alebgl77/grafana-llmops-forge): discovers available telemetry (OTel GenAI, LiteLLM, vLLM/TGI, DCGM), then generates and deploys seven dashboards for FinOps, agents, quality and governance. Automated query and contract checks run in E2E CI on Grafana 9.5 to 13.2. Generated queries are checked against a real Prometheus in CI. Rendering capture and optional DOM prechecks prepare a separate, optional human or vision-agent semantic visual review
 - [openspanguard](https://github.com/alebgl77/openspanguard): OTLP enrichment gateway that evaluates completed generation spans and exposes evaluation coverage next to quality scores, so a good average cannot hide unevaluated traffic
@@ -28,15 +34,16 @@ His focus is LLMOps, LLM FinOps, evaluation and evidence-first AI governance (EU
 - [claude-inc](https://github.com/alebgl77/claude-inc): Claude Code plugin that runs a project as a virtual company, with bounded review loops and SHA-256 records of submitted artifacts. Unreleased source 1.6.0-dev.0 has peer CEO, CTO and CAIO, nine departments and 64 skill manuals. Published v1.5.1 has peer CEO/CTO, eight departments and 54 manuals
 - [harnessmeter](https://github.com/alebgl77/harnessmeter): estimates the token footprint of instructions and skills, offline by default. Published npm 0.3.0 supports Claude Code session analysis and reviewable demotion patches. Unreleased source adds Codex inventories, baselines and CI budgets. Optional T2 review for Claude-profile audits sends claim text and session counts through an agent CLI to its model provider, using its quota
 
-## Contributions
+## Other contributions
 
+- [OpenTelemetry conformance #504](https://github.com/open-telemetry/semantic-conventions-conformance/pull/504) merged. The OpenAI mock initially returns in_progress to test background responses.
 - [AgentShield #123](https://github.com/affaan-m/agentshield/pull/123): merged; the scanner now discovers and classifies root .mcp.json files so MCP configurations reach the security rules
-- [LibreChat #15046](https://github.com/LibreChat-AI/LibreChat/pull/15046): merged documentation fix; made CLAUDE.md portable and restored CLAUDE.md/AGENTS.md parity for auth-cache guidance
 - [Claude SEO #285](https://github.com/AgriciDaniel/claude-seo/pull/285): improved JSON-LD detection and removed template-expression false positives; landed in v2.3.0 with authorship preserved
-- [Grafana plugin-tools #2841](https://github.com/grafana/plugin-tools/pull/2841): merged; signed-commit contributor guidance
-- [Grafana plugin-tools #2830](https://github.com/grafana/plugin-tools/pull/2830): merged; Node 24 .nvmrc scaffold update
-- [OpenTelemetry GenAI semantic conventions #516](https://github.com/open-telemetry/semantic-conventions-genai/pull/516): in review; recording token usage on fetch_response spans
-- [LangChain OpenWiki #818](https://github.com/langchain-ai/openwiki/pull/818): draft; Mistral provider support, with live Mistral validation still pending
+
+## Open pull requests
+
+- [OpenTelemetry GenAI #833](https://github.com/open-telemetry/semantic-conventions-genai/pull/833) proposes a conformance test against double counting of tokens when fetching a response.
+- [vLLM #69268](https://github.com/vllm-project/vllm/pull/69268) proposes preserving literal reasoning tags in Ripple answers.
 
 ## Optional
 
