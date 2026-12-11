@@ -20,6 +20,10 @@ His focus is LLMOps, LLM FinOps, evaluation and evidence-first AI governance (EU
 - [LangChain OpenWiki #818](https://github.com/langchain-ai/openwiki/pull/818) adds Mistral as a model provider.
 - [LibreChat #15046](https://github.com/LibreChat-AI/LibreChat/pull/15046) documents portable paths for agent sources and aligns CLAUDE.md and AGENTS.md guidance on authentication caching.
 
+## Enterprise case study
+
+- [Internal document assistant](https://github.com/alebgl77/alebgl77/blob/main/case-studies/document-assistant.md) — From business workshops to production in about two months. The assistant respects SharePoint permissions. IT monitors adoption and token consumption by model using Grafana. [Français](https://github.com/alebgl77/alebgl77/blob/main/case-studies/assistant-documentaire.fr.md) · [Español](https://github.com/alebgl77/alebgl77/blob/main/case-studies/asistente-documental.es.md)
+
 ## Selected projects
 
 - [VerifyLoop](https://github.com/alebgl77/VerifyLoop) runs project checks automatically, requests corrections after failures and prevents validation if an agent weakens protected acceptance criteria. In the [pilot](https://alebgl77.github.io/VerifyLoop/), three coding agents each solved six tasks on their first attempt. All 18 original solutions passed, so the study showed no improvement in the initial pass rate. One regression was deliberately introduced per solution. Smoke tests missed all 18. The full suite detected all 18 both via npm alone and via VerifyLoop. The simulated hook issued 18 correction requests. The study did not test repairs. [Data and replay](https://github.com/alebgl77/VerifyLoop/tree/main/study).
