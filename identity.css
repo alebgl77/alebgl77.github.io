@@ -1,0 +1,120 @@
+:root {
+  --bg: #f8f5ee;
+  --surface: #eee8dd;
+  --text: #22201d;
+  --muted: #625e58;
+  --accent: #9c3625;
+  --mark: #f0eadf;
+  --border: #cec7ba;
+  --ink: #060709;
+  --paper: #fcf9f1;
+  --signal: #fc684f;
+  --serif: 'Baskerville Old Face', 'Times New Roman', Georgia, serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111214;
+    --text: #f2efe9;
+    --muted: #c2bdb6;
+    --surface: #1b1b1e;
+    --accent: #ff9986;
+    --mark: #1d1d1f;
+    --border: #414145;
+    color-scheme: dark;
+  }
+}
+* {box-sizing:border-box}
+body {margin:0; color:var(--text); background:var(--bg); font:1rem/1.6 system-ui, sans-serif; overflow-wrap:anywhere}
+a {color:var(--accent); text-underline-offset:.2em}
+a:hover {text-decoration-thickness:2px}
+:focus-visible {outline:3px solid currentColor; outline-offset:4px}
+main:focus {outline:0}
+.skip,.vh {position:absolute; width:1px; height:1px; padding:0; overflow:hidden; clip-path:inset(50%); white-space:nowrap}
+.skip:focus {width:auto; height:auto; clip-path:none; padding:.75rem; background:var(--bg); z-index:5; left:.5rem; top:.5rem}
+.wrap {width:min(100% - 2.5rem, 70rem); margin-inline:auto}
+header,.hero {background:var(--ink);color:var(--paper)}
+header a,.hero a {color:inherit}
+.bar,.brand,.lang ul,.actions,.chips,.persona {display:flex; align-items:center}
+.bar {justify-content:space-between; min-height:4.7rem; gap:.75rem; border-bottom:1px solid #343438}
+.brand {gap:.9rem; font-size:.94rem; font-weight:650; letter-spacing:.15em; line-height:1.15; text-decoration:none;text-transform:uppercase}
+.brand svg {color:var(--signal); width:2.4rem; flex:none}
+.lang ul,.chips,.cards {margin:0;list-style:none;padding:0}
+.lang ul {gap:.15rem}
+.lang a {display:grid;place-items:center;min-height:44px;min-width:44px;font-size:.88rem;text-decoration:none;color:#c6c3bd}
+.lang a[aria-current],.lang a:hover {box-shadow:inset 0 -2px var(--signal);color:white}
+.hero-grid {display:grid;grid-template-columns:52% 48%;align-items:center;padding:clamp(2rem,4vw,4rem) 0}
+.hero-copy {position:relative;z-index:1}
+.hero h1 {font:400 clamp(3rem,5.75vw,5.35rem)/1.01 var(--serif); letter-spacing:-.043em;margin:.9rem 0 1.65rem;overflow-wrap:normal;text-wrap:balance}
+.hero h1 em {font-family:Garamond,'Times New Roman',serif}
+.hero h1 b {font-weight:400;color:var(--signal)}
+.hero .role,.ev {font:600 .8rem/1.5 'Consolas','Courier New',monospace;text-transform:uppercase;letter-spacing:.085em}
+.hero .role {margin:0;color:#d4d1cb}
+.glass {display:block;width:113%;margin-left:-13%;height:auto;mask-image:linear-gradient(to right,transparent,#000 19%)}
+.actions {flex-wrap:wrap;gap:.45rem 1.45rem;font-size:.96rem;font-weight:600}
+.actions a {padding:.76rem 0;text-decoration:none}
+.actions a:first-child {color:#120d0c;background:var(--signal);padding:.76rem 1.1rem}
+.actions a:last-child {text-decoration:underline;text-underline-offset:.32em;text-decoration-color:#8f8e90}
+.actions a:last-child:hover {text-decoration-color:var(--signal)}
+.actions span {display:inline-block;margin-left:.3em}
+@media (prefers-reduced-motion:no-preference) {
+  .actions span {transition:transform 180ms ease-out}
+  .actions a:is(:hover,:focus-visible) span {transform:translate(.14em,-.14em)}
+}
+.rest {max-width:62rem}
+.persona {gap:1.15rem;flex-wrap:wrap;border-bottom:1px solid var(--border);padding-block:1.5rem}
+.persona img {width:4rem;height:4rem;border-radius:50%;object-fit:cover}
+.lead {margin:0;flex:1;min-width:min(100%,18rem);max-width:66ch;line-height:1.55}
+.chips {gap:.2rem 1rem;flex-wrap:wrap;font-weight:600;font-size:.91rem}
+.chips a {display:block;padding:.45rem 0}
+h2,h3,h4 {line-height:1.15; text-wrap:balance}
+h2 {margin:2.7rem 0 1rem;font:400 clamp(2rem,3.8vw,3.25rem)/1.07 var(--serif);letter-spacing:-.035em}
+h3 {font-size:1.3rem;margin:2.1rem 0 .7rem;letter-spacing:-.025em}
+h4 {margin:0 0 .5rem;font-size:1.17rem}
+p,.list,.faq {max-width:78ch}
+code {font: .92em Consolas,monospace;background:var(--surface);padding:.08em .25em}
+.proof h2 {margin-top:2rem}
+.proof ul {display:grid;grid-template-columns:1fr 1fr;gap:1.35rem 2.2rem;list-style:none;padding:0;margin:0}
+.proof li {border-top:1px solid var(--border);padding-top:.75rem;line-height:1.55}
+.field-case {background:var(--mark);border-left:3px solid var(--accent);margin:2.3rem 0;padding:clamp(1.1rem,3vw,2.1rem)}
+.field-case .ev {margin:0;color:var(--accent)}
+.field-case h2 {margin:.75rem 0;font-size:clamp(1.9rem,3.2vw,2.65rem)}
+.field-case a {font-weight:600}
+.cards li,.faq div {border-top:1px solid var(--border);padding:1.25rem 0}
+.cards p,.faq dd {margin:.45rem 0 0}
+.cards .ev {font:inherit;font-size:.925rem;color:var(--muted);letter-spacing:normal;text-transform:none}
+.also,.list,.faq,.ev,footer {color:var(--muted)}
+.also {margin-top:1.4rem}
+.list {padding-left:1.1rem}
+.list li+li {margin-top:.65rem}
+.faq dt {font-weight:650;color:var(--text)}
+footer {border-top:1px solid var(--border);margin-top:2.6rem;padding:1.4rem 0 2.1rem;font-size:.9rem}
+footer p {margin:.3rem 0}
+@media(max-width:54rem) {
+  .hero-grid {grid-template-columns:55% 45%}
+  .hero h1 {font-size:clamp(2.6rem,6.1vw,3.45rem)}
+  .actions {gap:.25rem 1.2rem;font-size:.89rem}
+  .persona {gap:.8rem}
+  .chips {width:100%}
+}
+@media(max-width:42rem) {
+  .bar {min-height:4rem;gap:.25rem}
+  .brand {font-size:.76rem;letter-spacing:.06em;gap:.55rem}
+  .brand svg {width:1.9rem}
+  .lang a {min-width:2.4rem;font-size:.8rem}
+  .hero-grid,.hero-copy {display:flex;flex-direction:column;align-items:stretch}
+  .hero-grid {padding:2rem 0 1.65rem}
+  .hero-copy {display:contents}
+  .hero .role {font-size:.72rem;max-width:44ch}
+  .hero h1 {font-size:clamp(2.44rem,10vw,3.55rem);margin:.85rem 0 0}
+  .glass {width:100%;margin:0 auto;max-height:14rem;object-fit:contain;mask-image:none}
+  .actions {order:4;gap:.15rem .95rem;font-size:.91rem}
+  .actions a:first-child {padding:.75rem .84rem}
+  .proof ul {grid-template-columns:1fr;gap:.9rem}
+  .persona {padding-block:1.2rem}
+  .persona img {width:3.3rem;height:3.3rem}
+  .lead {font-size:.96rem;min-width:min(100%,11rem)}
+  .chips {gap:.15rem 1.2rem}
+  .chips a {padding:.6rem 0}
+}
+@media(max-width:23rem){.wrap{width:calc(100% - 2rem)}.brand{font-size:.72rem}.actions{font-size:.87rem}.actions a:first-child{padding:.75rem .6rem}}
