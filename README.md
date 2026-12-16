@@ -1,8 +1,8 @@
 # alebgl77.github.io
 
-Source of [alebgl77.github.io](https://alebgl77.github.io/), the trilingual profile site of **Alexandre Beguel**, Agentic AI Architect and external Chief AI Officer (CAIO) based in Paris.
+Source of [alebgl77.github.io](https://alebgl77.github.io/), the trilingual profile site of **Alexandre Beguel**, AI & Data Architect based in Paris.
 
-The site is an entity hub: one canonical page per language that search engines and AI answer engines can parse, with schema.org JSON-LD, hreflang alternates, a sitemap and an `llms.txt`. It is plain static HTML served by GitHub Pages: no build step, no JavaScript, no trackers, no external fonts.
+The site uses one canonical page per language, with schema.org JSON-LD, hreflang links, a sitemap and an `llms.txt`. GitHub Pages serves static HTML and CSS without a build step, client scripts, trackers or external fonts.
 
 ## Structure
 
@@ -25,4 +25,4 @@ Keep the three pages in sync: same facts, same `@id` values, same hreflang set o
 
 ## Profile
 
-The full profile, with project details and upstream contributions, is on GitHub: [github.com/alebgl77](https://github.com/alebgl77).
+The [GitHub profile](https://github.com/alebgl77) links back to each language’s `#portfolio` anchor. Preserve it when editing section names. Keep the six featured projects and eleven additional entries in sync with the JSON-LD list and `llms.txt`.

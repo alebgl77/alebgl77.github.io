@@ -1,8 +1,8 @@
 # Alexandre Beguel
 
-> Alexandre Beguel is an Agentic AI Architect and external Chief AI Officer (CAIO) based in Paris who builds production GenAI that can be measured, audited and controlled.
+> AI & Data Architect based in Paris, France. Alexandre advises technology leaders on AI architecture and builds production systems with their teams. He has 20 years of experience in IT and data and works in English, French and Spanish.
 
-His focus is LLMOps, LLM FinOps, evaluation and evidence-first AI governance (EU AI Act, ISO/IEC 42001, NIST AI RMF). He is the founder of Digitalizor and has 20 years of experience across IT, data and AI. He works in French (native), English and Spanish. Engagements take GenAI from scoping to production for mid-sized companies, startups and e-commerce businesses: scoping and architecture, measurable production, governance and compliance, external CAIO and training.
+His work includes AI agents, retrieval, model evaluation, observability, governance, cost analysis, training and fractional AI leadership.
 
 ## Profile
 
@@ -15,46 +15,68 @@ His focus is LLMOps, LLM FinOps, evaluation and evidence-first AI governance (EU
 
 ## Merged contributions
 
-- [OpenTelemetry GenAI #516](https://github.com/open-telemetry/semantic-conventions-genai/pull/516) documents how to record token counts on fetch_response spans when the response includes them, without counting the original generation twice in usage metrics.
-- Grafana plugin-tools uses [Node.js 24 in new plugin scaffolds](https://github.com/grafana/plugin-tools/pull/2830) and includes [commit signing instructions](https://github.com/grafana/plugin-tools/pull/2841).
-- [LangChain OpenWiki #818](https://github.com/langchain-ai/openwiki/pull/818) adds Mistral as a model provider.
-- [LibreChat #15046](https://github.com/LibreChat-AI/LibreChat/pull/15046) documents portable paths for agent sources and aligns CLAUDE.md and AGENTS.md guidance on authentication caching.
+- **[OpenTelemetry GenAI](https://github.com/open-telemetry/semantic-conventions-genai/pull/516)** · Helped define how to record token usage when retrieving asynchronous responses.
+- **[Google / Elephant Goldfish Model](https://github.com/google/elephant-goldfish-model/pull/681)** · Tested how a purchasing agent handles an unknown shipping cost.
+- **[LangChain OpenWiki](https://github.com/langchain-ai/openwiki/pull/818)** · Added Mistral models without introducing a new dependency.
+- **[Grafana plugin-tools](https://github.com/grafana/plugin-tools/pull/2830)** · Updated the plugin template to Node.js 24 and [documented commit signing](https://github.com/grafana/plugin-tools/pull/2841).
+- **[OpenTelemetry #504](https://github.com/open-telemetry/semantic-conventions-conformance/pull/504)** · Updated the test server to simulate a background response still in progress.
+- **[LibreChat #15046](https://github.com/LibreChat-AI/LibreChat/pull/15046)** · Made agent instructions portable across development environments.
+- **[AgentShield #123](https://github.com/affaan-m/agentshield/pull/123)** · Fixed detection of project-level `.mcp.json` files.
 
-## Enterprise case study
+## Released changes and directory listings
 
-- [Internal document assistant](https://github.com/alebgl77/alebgl77/blob/main/case-studies/document-assistant.md) — From business workshops to production in about two months. The assistant respects SharePoint permissions. IT monitors adoption and token consumption by model using Grafana. [Français](https://github.com/alebgl77/alebgl77/blob/main/case-studies/assistant-documentaire.fr.md) · [Español](https://github.com/alebgl77/alebgl77/blob/main/case-studies/asistente-documental.es.md)
+**[Claude SEO #285](https://github.com/AgriciDaniel/claude-seo/pull/285)** · The maintainer [incorporated the JSON-LD fix into v2.3.0](https://github.com/AgriciDaniel/claude-seo/pull/285#issuecomment-5623681972) with author credit.
 
-## Selected projects
+**Directory listings** · [Grafana LLMOps Forge](https://github.com/adriannovegil/awesome-observability/pull/114) · [Claude, Inc.](https://github.com/hashgraph-online/awesome-ai-plugins/pull/1814) · [FTP Deploy MCP](https://github.com/punkpeye/awesome-mcp-servers/pull/10642)
 
-- [VerifyLoop](https://github.com/alebgl77/VerifyLoop) runs project checks automatically, requests corrections after failures and prevents validation if an agent weakens protected acceptance criteria. In the [pilot](https://alebgl77.github.io/VerifyLoop/), three coding agents each solved six tasks on their first attempt. All 18 original solutions passed, so the study showed no improvement in the initial pass rate. One regression was deliberately introduced per solution. Smoke tests missed all 18. The full suite detected all 18 both via npm alone and via VerifyLoop. The simulated hook issued 18 correction requests. The study did not test repairs. [Data and replay](https://github.com/alebgl77/VerifyLoop/tree/main/study).
-- [AI Factory](https://github.com/alebgl77/ai-factory) lets teams track agent tasks, review decisions that require human approval and compare model routing and token costs. The [3D demo](https://alebgl77.github.io/ai-factory/?lang=en) runs on fictional data. Teams can host a private pilot.
+## Research and engineering
 
-- [grafana-llmops-forge](https://github.com/alebgl77/grafana-llmops-forge): discovers available telemetry (OTel GenAI, LiteLLM, vLLM/TGI, DCGM), then generates and deploys seven dashboards for FinOps, agents, quality and governance. Automated query and contract checks run in E2E CI on Grafana 9.5 to 13.2. Generated queries are checked against a real Prometheus in CI. Rendering capture and optional DOM prechecks prepare a separate, optional human or vision-agent semantic visual review
-- [openspanguard](https://github.com/alebgl77/openspanguard): OTLP enrichment gateway that evaluates completed generation spans and exposes evaluation coverage next to quality scores, so a good average cannot hide unevaluated traffic
-- [dsh-plugin-otel-genai](https://github.com/alebgl77/dsh-plugin-otel-genai): content-free OpenTelemetry GenAI token and latency metrics for DeepSeek Harness, ready for the grafana-llmops-forge dashboards
-- [open-shadow-ai](https://github.com/alebgl77/open-shadow-ai): self-hosted Shadow AI discovery that correlates network, endpoint and identity signals, with an explicit evidence level per finding; presence is never reported as usage
-- [ftp-deploy-mcp](https://github.com/alebgl77/ftp-deploy-mcp): MCP deployment server for FTP, FTPS and SFTP with local-root confinement and SFTP host-key pinning. Enabling stateDir adds the durable workflow: SHA-256-verified staged promotion, explicit MCP confirmation, resume and conservative rollback of acknowledged changes. [Version 0.4.0](https://github.com/alebgl77/ftp-deploy-mcp/releases/tag/v0.4.0) adds a transfer preview and local evidence exports.
-- [tierdecay](https://github.com/alebgl77/tierdecay): per-repo learning layer for AI coding routers that moves recurring task classes to a cheaper tier after statistically confirmed successes. In a controlled pilot, the fast tier without a playbook cost 0.657x frontier cost per task at warm-cache prices (95% interval 0.626 to 0.694; nine paired tasks, 36 runs overall). A protocol replay modeled 24% lower cost than always-frontier, including distillation; this is a different comparison from the fast-tier ratio
-- [claude-inc](https://github.com/alebgl77/claude-inc): Claude Code plugin that runs a project as a virtual company, with bounded review loops and SHA-256 records of submitted artifacts. Unreleased source 1.6.0-dev.0 has peer CEO, CTO and CAIO, nine departments and 64 skill manuals. Published v1.5.1 has peer CEO/CTO, eight departments and 54 manuals
-- [harnessmeter](https://github.com/alebgl77/harnessmeter): estimates the token footprint of instructions and skills, offline by default. Published npm 0.3.0 supports Claude Code session analysis and reviewable demotion patches. Unreleased source adds Codex inventories, baselines and CI budgets. Optional T2 review for Claude-profile audits sends claim text and session counts through an agent CLI to its model provider, using its quota
+[Production case study](https://github.com/alebgl77/alebgl77/blob/main/case-studies/document-assistant.md) · I worked with IT to take an internal assistant from workshops to production in about two months. SharePoint permissions determine which documents can inform each answer. Grafana shows adoption and token usage by model.
 
-## Other contributions
+**[Google Agent Mesh × Hermes](https://github.com/google/agentmesh/issues/1081#issuecomment-7692827236)** · Tested a remote CRM on two hosts. The read succeeded and the mesh denied the write. I called the Hermes tool registry directly, without a model. The CRM ran on a second Windows host. The mesh itself ran on one host.
 
-- [OpenTelemetry conformance #504](https://github.com/open-telemetry/semantic-conventions-conformance/pull/504) merged. The OpenAI mock initially returns in_progress to test background responses.
-- [AgentShield #123](https://github.com/affaan-m/agentshield/pull/123): merged; the scanner now discovers and classifies root .mcp.json files so MCP configurations reach the security rules
-- [Claude SEO #285](https://github.com/AgriciDaniel/claude-seo/pull/285): improved JSON-LD detection and removed template-expression false positives; landed in v2.3.0 with authorship preserved
+**[Anthropic Skills](https://github.com/anthropics/skills/discussions/2376)** · Published a comparison of 64 paired prompts. The second configuration gained 18 matches and lost 6. Each configuration ran once per request. Several settings changed, so the comparison cannot isolate the effect of wording.
+
+- **[Microsoft Agent Governance Toolkit](https://github.com/microsoft/agent-governance-toolkit/issues/4363#issuecomment-7749200663)** · Reviewed how the approval screen identifies the resource an agent will actually modify.
+- **[Hugging Face Transformers](https://github.com/huggingface/transformers/pull/49043#discussion_r4660684384)** · Reviewed cache consistency after partial rollback in speculative decoding.
+- **[TencentDB Agent Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory/issues/2085#issuecomment-7677733989)** · Compared token overhead across memory layouts using 15 records.
+- **[MCP Toolbox · OTLP](https://github.com/luk3skyw4lker/mcp-toolbox/pull/1)** · My batching tests were merged into a contributor’s fork. They cover the 200-point request limit.
 
 ## Open pull requests
 
-- [OpenTelemetry Python GenAI #1298](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1298) proposes recording the original token counts on each fetch_response span without adding to usage metrics on repeated reads.
-- [vLLM #69268](https://github.com/vllm-project/vllm/pull/69268) proposes preserving literal reasoning tags in Ripple answers.
+- **[Google MCP Toolbox](https://github.com/googleapis/mcp-toolbox/pull/4851)** · My tests are included in #4851. The author also [credited me for diagnosing a flaky test](https://github.com/googleapis/mcp-toolbox/pull/4855) in #4855.
+- **[OpenTelemetry Python GenAI #1298](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1298)** · Record usage on fetch spans without counting the same tokens again.
+- **[OpenTelemetry #864](https://github.com/open-telemetry/semantic-conventions-genai/pull/864)** · Show how to count one background inference across repeated reads.
+- **[OpenTelemetry #696](https://github.com/open-telemetry/semantic-conventions-conformance/pull/696)** · Handle missing usage data when the cache serves a complete response.
+- **[vLLM #69268](https://github.com/vllm-project/vllm/pull/69268)** · Preserve literal reasoning tags in Ripple answers.
+
+## Featured projects
+
+- **[AI Factory](https://github.com/alebgl77/ai-factory)** · Review an agent’s proposed actions, check the evidence and track model costs. [Review the order](https://alebgl77.github.io/ai-factory/docs/agent-approval.html) · [Explore the 3D demo](https://alebgl77.github.io/ai-factory/?lang=en)
+- **[VerifyLoop](https://github.com/alebgl77/VerifyLoop)** · Run project checks after an agent edits code and flag changes that weaken a test. [Inspect the test](https://alebgl77.github.io/VerifyLoop/challenge.html#eval) · [Six examples](https://alebgl77.github.io/VerifyLoop/)
+- **[Grafana LLMOps Forge](https://github.com/alebgl77/grafana-llmops-forge)** · Build Grafana dashboards from existing metrics to compare model costs, usage and quality. [v2.0.5](https://github.com/alebgl77/grafana-llmops-forge/releases/tag/v2.0.5)
+- **[Claude, Inc.](https://github.com/alebgl77/claude-inc)** · Plan a release with a team of agents and review what each one delivered. [Release demo](https://alebgl77.github.io/claude-inc/missions.html#mission=release) · [v1.5.1](https://github.com/alebgl77/claude-inc/releases/tag/v1.5.1)
+- **[OpenShadow AI](https://github.com/alebgl77/open-shadow-ai)** · Distinguish installed AI tools from observed use across the organization. Preview. [v0.3.0](https://github.com/alebgl77/open-shadow-ai/releases/tag/v0.3.0)
+- **[TierDecay](https://github.com/alebgl77/tierdecay)** · Use a repository’s test history to identify coding tasks a lower-cost model can handle. [Pilot results](https://github.com/alebgl77/tierdecay/blob/main/benchmarks/pilot-v1/RESULTS.md) · [v0.5.0](https://github.com/alebgl77/tierdecay/releases/tag/v0.5.0)
+
+In the [VerifyLoop study](https://github.com/alebgl77/VerifyLoop/tree/main/study), the full test suite caught all 18 deliberately introduced regressions with or without VerifyLoop. The hook automated 18 requests for correction. We did not measure whether the agents fixed the regressions.
+
+## Other projects
+
+- **[AnswerLineage](https://github.com/alebgl77/AnswerLineage)** · Prototype for tracing which agent answers depend on a corrected source.
+- **[OpenSpanGuard](https://github.com/alebgl77/openspanguard)** · Add evaluation signals to existing traces. Developer preview. [v0.1.0](https://github.com/alebgl77/openspanguard/releases/tag/v0.1.0)
+- **[FTP Deploy MCP](https://github.com/alebgl77/ftp-deploy-mcp)** · Review file transfers before deployment over FTP, FTPS or SFTP. [v0.4.0](https://github.com/alebgl77/ftp-deploy-mcp/releases/tag/v0.4.0)
+- **[harnessmeter](https://github.com/alebgl77/harnessmeter)** · Estimate the context used by project instructions. [v0.3.0](https://github.com/alebgl77/harnessmeter/releases/tag/v0.3.0)
+- **[DeepSeek Harness · OpenTelemetry](https://github.com/alebgl77/dsh-plugin-otel-genai)** · Export token and latency metrics over OTLP.
+- **[Generative Engine Monitor](https://github.com/alebgl77/generative-engine-monitor)** · Measure brand visibility in model responses.
+- **[Awesome AI Architect](https://github.com/alebgl77/awesome-ai-architect)** · Explore a catalog of AI engineering tools.
+- **[Pilovo](https://github.com/alebgl77/pilovo)** · Monitor activity in AI assistant tabs in Chrome.
+- **[Promptor](https://github.com/alebgl77/promptor)** · Refine prompts with human review at each step.
+- **[Design MD Viewer](https://github.com/alebgl77/design-md-viewer)** · Inspect design tokens and components in the browser.
+- **[Open FullScreenshot](https://github.com/alebgl77/open-fullscreenshot)** · Capture full web pages in Chrome.
 
 ## Optional
 
-- [generative-engine-monitor](https://github.com/alebgl77/generative-engine-monitor): measures brand visibility in AI answers, comparing parametric and web-grounded modes with bootstrap confidence intervals
-- [awesome-ai-architect](https://github.com/alebgl77/awesome-ai-architect): self-updating map of the GenAI engineering stack, classified daily by GitHub Actions
-- [awesome-ai-architect explorer](https://alebgl77.github.io/awesome-ai-architect/): interactive explorer of the map
-- [claude-inc project page](https://alebgl77.github.io/claude-inc/): project site for claude-inc
-- [openspanguard project page](https://alebgl77.github.io/openspanguard/): project site for openspanguard
-- [Malt](https://www.malt.fr/profile/alexandrebeguel): freelance profile
-- [Sitemap](https://alebgl77.github.io/sitemap.xml): all pages of this site
+- [Portfolio](https://alebgl77.github.io/#portfolio)
+- [Malt](https://www.malt.fr/profile/alexandrebeguel)
+- [Sitemap](https://alebgl77.github.io/sitemap.xml)
