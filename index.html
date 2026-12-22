@@ -48,7 +48,7 @@
       "name": "Alexandre Beguel · AI & Data Architect",
       "inLanguage": "en",
       "dateCreated": "2026-10-21",
-      "dateModified": "2026-12-17",
+      "dateModified": "2026-12-22",
       "mainEntity": {
         "@id": "https://alebgl77.github.io/#person"
       },
@@ -428,6 +428,7 @@
 </ul>
 <details><summary>Additional contributions and directory listings</summary>
 <ul class="list"><li><strong><a href="https://github.com/open-telemetry/semantic-conventions-conformance/pull/504">OpenTelemetry #504</a></strong> · Updated the test server to simulate a background response still in progress.</li>
+<li><strong><a href="https://github.com/open-telemetry/semantic-conventions-genai/pull/864">OpenTelemetry #864</a></strong> · Showed how to count one background inference across repeated reads.</li>
 <li><strong><a href="https://github.com/LibreChat-AI/LibreChat/pull/15046">LibreChat #15046</a></strong> · Made agent instructions portable across development environments.</li>
 <li><strong><a href="https://github.com/affaan-m/agentshield/pull/123">AgentShield #123</a></strong> · Fixed detection of project-level <code>.mcp.json</code> files.</li>
 <li><strong><a href="https://github.com/AgriciDaniel/claude-seo/pull/285">Claude SEO #285</a></strong> · The maintainer <a href="https://github.com/AgriciDaniel/claude-seo/pull/285#issuecomment-5623681972">incorporated the JSON-LD fix into v2.3.0</a> with author credit.</li></ul><p><strong>Directory listings</strong> · <a href="https://github.com/adriannovegil/awesome-observability/pull/114">Grafana LLMOps Forge</a> · <a href="https://github.com/hashgraph-online/awesome-ai-plugins/pull/1814">Claude, Inc.</a> · <a href="https://github.com/punkpeye/awesome-mcp-servers/pull/10642">FTP Deploy MCP</a></p>
@@ -452,7 +453,6 @@
 <h3>Open pull requests</h3>
 <ul class="list"><li><strong><a href="https://github.com/googleapis/mcp-toolbox/pull/4851">Google MCP Toolbox</a></strong> · My tests are included in #4851. The author also <a href="https://github.com/googleapis/mcp-toolbox/pull/4855">credited me for diagnosing a flaky test</a> in #4855.</li>
 <li><strong><a href="https://github.com/open-telemetry/opentelemetry-python-genai/pull/1298">OpenTelemetry Python GenAI #1298</a></strong> · Record usage on fetch spans without counting the same tokens again.</li>
-<li><strong><a href="https://github.com/open-telemetry/semantic-conventions-genai/pull/864">OpenTelemetry #864</a></strong> · Show how to count one background inference across repeated reads.</li>
 <li><strong><a href="https://github.com/open-telemetry/semantic-conventions-conformance/pull/696">OpenTelemetry #696</a></strong> · Handle missing usage data when the cache serves a complete response.</li>
 <li><strong><a href="https://github.com/vllm-project/vllm/pull/69268">vLLM #69268</a></strong> · Preserve literal reasoning tags in Ripple answers.</li></ul>
 </details>
@@ -465,7 +465,7 @@
 <li><h4><a href="https://github.com/alebgl77/grafana-llmops-forge">Grafana LLMOps Forge</a></h4><p>Build Grafana dashboards from existing metrics to compare model costs, usage and quality.</p><p class="ev"><a href="https://github.com/alebgl77/grafana-llmops-forge/releases/tag/v2.0.5">v2.0.5</a></p></li>
 <li><h4><a href="https://github.com/alebgl77/claude-inc">Claude, Inc.</a></h4><p>Plan a release with a team of agents and review what each one delivered.</p><p class="ev"><a href="https://alebgl77.github.io/claude-inc/missions.html#mission=release">Release demo</a> · <a href="https://github.com/alebgl77/claude-inc/releases/tag/v1.5.1">v1.5.1</a></p></li>
 <li><h4><a href="https://github.com/alebgl77/open-shadow-ai">OpenShadow AI</a></h4><p>Distinguish installed AI tools from observed use across the organization. Preview.</p><p class="ev"><a href="https://github.com/alebgl77/open-shadow-ai/releases/tag/v0.3.0">v0.3.0</a></p></li>
-<li><h4><a href="https://github.com/alebgl77/tierdecay">TierDecay</a></h4><p>Use a repository’s test history to identify coding tasks a lower-cost model can handle.</p><p class="ev"><a href="https://github.com/alebgl77/tierdecay/blob/main/benchmarks/pilot-v1/RESULTS.md">Pilot results</a> · <a href="https://github.com/alebgl77/tierdecay/releases/tag/v0.5.0">v0.5.0</a></p></li>
+<li><h4><a href="https://github.com/alebgl77/tierdecay">TierDecay</a></h4><p>Use a repository’s test history to identify coding tasks a lower-cost model can handle.</p><p class="ev"><a href="https://github.com/alebgl77/tierdecay/blob/main/benchmarks/pilot-v1/RESULTS.md">Pilot results</a> · <a href="https://github.com/alebgl77/tierdecay/releases/tag/v0.5.1">v0.5.1</a></p></li>
 </ul>
 <details><summary>VerifyLoop study and limitations</summary>
 <p>In the <a href="https://github.com/alebgl77/VerifyLoop/tree/main/study">VerifyLoop study</a>, the full test suite caught all 18 deliberately introduced regressions with or without VerifyLoop. The hook automated 18 requests for correction. We did not measure whether the agents fixed the regressions.</p>
@@ -481,7 +481,7 @@
 <li><h4><a href="https://github.com/alebgl77/AnswerLineage">AnswerLineage</a></h4><p>Prototype for tracing which agent answers depend on a corrected source.</p></li>
 <li><h4><a href="https://github.com/alebgl77/openspanguard">OpenSpanGuard</a></h4><p>Add evaluation signals to existing traces. Developer preview.</p><p class="ev"><a href="https://github.com/alebgl77/openspanguard/releases/tag/v0.1.0">v0.1.0</a></p></li>
 <li><h4><a href="https://github.com/alebgl77/ftp-deploy-mcp">FTP Deploy MCP</a></h4><p>Review file transfers before deployment over FTP, FTPS or SFTP.</p><p class="ev"><a href="https://github.com/alebgl77/ftp-deploy-mcp/releases/tag/v0.4.0">v0.4.0</a></p></li>
-<li><h4><a href="https://github.com/alebgl77/harnessmeter">harnessmeter</a></h4><p>Estimate the context used by project instructions.</p><p class="ev"><a href="https://github.com/alebgl77/harnessmeter/releases/tag/v0.3.0">v0.3.0</a></p></li>
+<li><h4><a href="https://github.com/alebgl77/harnessmeter">harnessmeter</a></h4><p>Estimate the context used by project instructions.</p><p class="ev"><a href="https://github.com/alebgl77/harnessmeter/releases/tag/v0.4.0">v0.4.0</a></p></li>
 <li><h4><a href="https://github.com/alebgl77/dsh-plugin-otel-genai">DeepSeek Harness · OpenTelemetry</a></h4><p>Export token and latency metrics over OTLP.</p></li>
 <li><h4><a href="https://github.com/alebgl77/generative-engine-monitor">Generative Engine Monitor</a></h4><p>Measure brand visibility in model responses.</p></li>
 <li><h4><a href="https://github.com/alebgl77/awesome-ai-architect">Awesome AI Architect</a></h4><p>Explore a catalog of AI engineering tools.</p></li>
@@ -513,6 +513,6 @@
 <ul class="chips" aria-label="Profiles"><li><a href="https://beguel.com/" rel="me">beguel.com</a></li><li><a href="https://www.linkedin.com/in/beguel/" rel="me">LinkedIn</a></li><li><a href="https://www.malt.fr/profile/alexandrebeguel" rel="me">Malt</a></li><li><a href="https://github.com/alebgl77" rel="me">GitHub</a></li></ul>
 </div></section>
 </div></main>
-<footer><div class="wrap"><p>Alexandre Beguel · AI &amp; Data Architect · Updated <time datetime="2026-12-17">17 December 2026</time></p></div></footer>
+<footer><div class="wrap"><p>Alexandre Beguel · AI &amp; Data Architect · Updated <time datetime="2026-12-22">22 December 2026</time></p></div></footer>
 </body>
 </html>
