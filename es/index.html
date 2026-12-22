@@ -48,7 +48,7 @@
       "name": "Alexandre Beguel · Arquitecto de IA y datos",
       "inLanguage": "es",
       "dateCreated": "2026-10-21",
-      "dateModified": "2026-12-17",
+      "dateModified": "2026-12-22",
       "mainEntity": {
         "@id": "https://alebgl77.github.io/#person"
       },
@@ -428,6 +428,7 @@
 </ul>
 <details><summary>Otras contribuciones y directorios</summary>
 <ul class="list"><li><strong><a href="https://github.com/open-telemetry/semantic-conventions-conformance/pull/504">OpenTelemetry #504</a></strong> · Adapté el servidor de pruebas para simular una respuesta aún en proceso.</li>
+<li><strong><a href="https://github.com/open-telemetry/semantic-conventions-genai/pull/864">OpenTelemetry #864</a></strong> · Mostré cómo contar una sola inferencia aunque se consulte varias veces.</li>
 <li><strong><a href="https://github.com/LibreChat-AI/LibreChat/pull/15046">LibreChat #15046</a></strong> · Unifiqué las instrucciones de los agentes entre entornos de desarrollo.</li>
 <li><strong><a href="https://github.com/affaan-m/agentshield/pull/123">AgentShield #123</a></strong> · Corregí la detección de archivos <code>.mcp.json</code> en la raíz de los proyectos.</li>
 <li><strong><a href="https://github.com/AgriciDaniel/claude-seo/pull/285">Claude SEO #285</a></strong> · El mantenedor <a href="https://github.com/AgriciDaniel/claude-seo/pull/285#issuecomment-5623681972">incorporó la corrección de JSON-LD en la v2.3.0</a> conservando la autoría.</li></ul><p><strong>Directorios</strong> · <a href="https://github.com/adriannovegil/awesome-observability/pull/114">Grafana LLMOps Forge</a> · <a href="https://github.com/hashgraph-online/awesome-ai-plugins/pull/1814">Claude, Inc.</a> · <a href="https://github.com/punkpeye/awesome-mcp-servers/pull/10642">FTP Deploy MCP</a></p>
@@ -452,7 +453,6 @@
 <h3>Pull requests abiertas</h3>
 <ul class="list"><li><strong><a href="https://github.com/googleapis/mcp-toolbox/pull/4851">Google MCP Toolbox</a></strong> · El autor incluyó mis pruebas en la PR #4851 y <a href="https://github.com/googleapis/mcp-toolbox/pull/4855">reconoció mi diagnóstico</a> de otro fallo en la PR #4855.</li>
 <li><strong><a href="https://github.com/open-telemetry/opentelemetry-python-genai/pull/1298">OpenTelemetry Python GenAI #1298</a></strong> · Registrar el consumo en cada lectura sin volver a contar los mismos tokens.</li>
-<li><strong><a href="https://github.com/open-telemetry/semantic-conventions-genai/pull/864">OpenTelemetry #864</a></strong> · Mostrar cómo contar una sola inferencia aunque se consulte varias veces.</li>
 <li><strong><a href="https://github.com/open-telemetry/semantic-conventions-conformance/pull/696">OpenTelemetry #696</a></strong> · Adaptar las comprobaciones a las respuestas servidas por completo desde la caché.</li>
 <li><strong><a href="https://github.com/vllm-project/vllm/pull/69268">vLLM #69268</a></strong> · Conservar las etiquetas de razonamiento literales en las respuestas de Ripple.</li></ul>
 </details>
@@ -465,7 +465,7 @@
 <li><h4><a href="https://github.com/alebgl77/grafana-llmops-forge">Grafana LLMOps Forge</a></h4><p>Crear paneles de Grafana para comparar costes, consumo y calidad por modelo.</p><p class="ev"><a href="https://github.com/alebgl77/grafana-llmops-forge/releases/tag/v2.0.5">v2.0.5</a></p></li>
 <li><h4><a href="https://github.com/alebgl77/claude-inc">Claude, Inc.</a></h4><p>Planificar un lanzamiento con varios agentes y revisar sus entregables.</p><p class="ev"><a href="https://alebgl77.github.io/claude-inc/missions.html#mission=release">Demo de lanzamiento</a> · <a href="https://github.com/alebgl77/claude-inc/releases/tag/v1.5.1">v1.5.1</a></p></li>
 <li><h4><a href="https://github.com/alebgl77/open-shadow-ai">OpenShadow AI</a></h4><p>Distinguir las herramientas de IA instaladas de las que tienen uso comprobado. Versión preliminar.</p><p class="ev"><a href="https://github.com/alebgl77/open-shadow-ai/releases/tag/v0.3.0">v0.3.0</a></p></li>
-<li><h4><a href="https://github.com/alebgl77/tierdecay">TierDecay</a></h4><p>Usar el historial de pruebas para identificar tareas que puede resolver un modelo de menor coste.</p><p class="ev"><a href="https://github.com/alebgl77/tierdecay/blob/main/benchmarks/pilot-v1/RESULTS.md">Resultados del piloto</a> · <a href="https://github.com/alebgl77/tierdecay/releases/tag/v0.5.0">v0.5.0</a></p></li>
+<li><h4><a href="https://github.com/alebgl77/tierdecay">TierDecay</a></h4><p>Usar el historial de pruebas para identificar tareas que puede resolver un modelo de menor coste.</p><p class="ev"><a href="https://github.com/alebgl77/tierdecay/blob/main/benchmarks/pilot-v1/RESULTS.md">Resultados del piloto</a> · <a href="https://github.com/alebgl77/tierdecay/releases/tag/v0.5.1">v0.5.1</a></p></li>
 </ul>
 <details><summary>Estudio de VerifyLoop y limitaciones</summary>
 <p>En el <a href="https://github.com/alebgl77/VerifyLoop/tree/main/study">estudio de VerifyLoop</a>, la batería completa de pruebas detectó las 18 regresiones introducidas deliberadamente, con y sin VerifyLoop. La herramienta automatizó las 18 solicitudes de corrección. No medimos si los agentes las corrigieron.</p>
@@ -481,7 +481,7 @@
 <li><h4><a href="https://github.com/alebgl77/AnswerLineage">AnswerLineage</a></h4><p>Prototipo para rastrear qué respuestas de agentes dependen de un dato corregido.</p></li>
 <li><h4><a href="https://github.com/alebgl77/openspanguard">OpenSpanGuard</a></h4><p>Añadir señales de evaluación a las trazas existentes. Versión preliminar.</p><p class="ev"><a href="https://github.com/alebgl77/openspanguard/releases/tag/v0.1.0">v0.1.0</a></p></li>
 <li><h4><a href="https://github.com/alebgl77/ftp-deploy-mcp">FTP Deploy MCP</a></h4><p>Revisar transferencias antes de desplegar por FTP, FTPS o SFTP.</p><p class="ev"><a href="https://github.com/alebgl77/ftp-deploy-mcp/releases/tag/v0.4.0">v0.4.0</a></p></li>
-<li><h4><a href="https://github.com/alebgl77/harnessmeter">harnessmeter</a></h4><p>Estimar el contexto que consumen las instrucciones del proyecto.</p><p class="ev"><a href="https://github.com/alebgl77/harnessmeter/releases/tag/v0.3.0">v0.3.0</a></p></li>
+<li><h4><a href="https://github.com/alebgl77/harnessmeter">harnessmeter</a></h4><p>Estimar el contexto que consumen las instrucciones del proyecto.</p><p class="ev"><a href="https://github.com/alebgl77/harnessmeter/releases/tag/v0.4.0">v0.4.0</a></p></li>
 <li><h4><a href="https://github.com/alebgl77/dsh-plugin-otel-genai">DeepSeek Harness · OpenTelemetry</a></h4><p>Exportar métricas de consumo y latencia por OTLP.</p></li>
 <li><h4><a href="https://github.com/alebgl77/generative-engine-monitor">Generative Engine Monitor</a></h4><p>Medir la visibilidad de marcas en respuestas de modelos.</p></li>
 <li><h4><a href="https://github.com/alebgl77/awesome-ai-architect">Awesome AI Architect</a></h4><p>Explorar herramientas de ingeniería de IA.</p></li>
@@ -513,6 +513,6 @@
 <ul class="chips" aria-label="Perfiles"><li><a href="https://beguel.com/" rel="me">beguel.com</a></li><li><a href="https://www.linkedin.com/in/beguel/" rel="me">LinkedIn</a></li><li><a href="https://www.malt.fr/profile/alexandrebeguel" rel="me">Malt</a></li><li><a href="https://github.com/alebgl77" rel="me">GitHub</a></li></ul>
 </div></section>
 </div></main>
-<footer><div class="wrap"><p>Alexandre Beguel · Arquitecto de IA y datos · Actualizado el <time datetime="2026-12-17">17 de diciembre de 2026</time></p></div></footer>
+<footer><div class="wrap"><p>Alexandre Beguel · Arquitecto de IA y datos · Actualizado el <time datetime="2026-12-22">22 de diciembre de 2026</time></p></div></footer>
 </body>
 </html>
