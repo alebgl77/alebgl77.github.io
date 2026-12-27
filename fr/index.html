@@ -48,7 +48,7 @@
       "name": "Alexandre Beguel · Architecte IA et data",
       "inLanguage": "fr",
       "dateCreated": "2026-10-21",
-      "dateModified": "2026-12-22",
+      "dateModified": "2026-12-27",
       "mainEntity": {
         "@id": "https://alebgl77.github.io/#person"
       },
@@ -421,14 +421,15 @@
 <section id="proof" class="proof" aria-labelledby="h-proof">
 <h2 id="h-proof">Contributions open source</h2>
 <ul class="proof-grid">
-<li><h3><a href="https://github.com/open-telemetry/semantic-conventions-genai/pull/516">OpenTelemetry GenAI</a></h3><p>Spécification du suivi des tokens à la lecture des réponses asynchrones.</p></li>
+<li><h3><a href="https://github.com/open-telemetry/semantic-conventions-genai/pull/516">OpenTelemetry GenAI</a></h3><p>J’ai contribué à la convention de suivi des tokens, puis <a href="https://github.com/open-telemetry/opentelemetry-python-genai/pull/1298">à son implémentation en Python</a> pour éviter les doubles comptes dans les métriques.</p></li>
 <li><h3><a href="https://github.com/google/elephant-goldfish-model/pull/681">Google / Elephant Goldfish Model</a></h3><p>Test d’un agent d’achat face à des frais de port inconnus.</p></li>
 <li><h3><a href="https://github.com/langchain-ai/openwiki/pull/818">LangChain OpenWiki</a></h3><p>Intégration des modèles Mistral sans dépendance supplémentaire.</p></li>
 <li><h3><a href="https://github.com/grafana/plugin-tools/pull/2830">Grafana plugin-tools</a></h3><p>Migration du modèle de plugin vers Node.js 24 et <a href="https://github.com/grafana/plugin-tools/pull/2841">guide de signature des commits</a>.</p></li>
 </ul>
 <details><summary>Autres contributions et référencements</summary>
 <ul class="list"><li><strong><a href="https://github.com/open-telemetry/semantic-conventions-conformance/pull/504">OpenTelemetry #504</a></strong> · Adaptation du serveur de test pour simuler une réponse en cours de génération.</li>
-<li><strong><a href="https://github.com/open-telemetry/semantic-conventions-genai/pull/864">OpenTelemetry #864</a></strong> · Documentation du décompte d’une seule inférence malgré plusieurs lectures.</li>
+<li><strong><a href="https://github.com/open-telemetry/semantic-conventions-genai/pull/864">OpenTelemetry #864</a></strong> · J’ai documenté comment compter une seule inférence même si la réponse est lue plusieurs fois. L’<a href="https://github.com/open-telemetry/semantic-conventions-genai/pull/900">exemple de référence</a> mesure séparément la durée de l’inférence et celle de chaque lecture.</li>
+<li><strong><a href="https://github.com/open-telemetry/semantic-conventions-conformance/pull/696">OpenTelemetry #696</a></strong> · J’ai corrigé un contrôle qui exigeait un décompte des tokens même quand le cache fournissait la réponse complète.</li>
 <li><strong><a href="https://github.com/LibreChat-AI/LibreChat/pull/15046">LibreChat #15046</a></strong> · Harmonisation des instructions des agents entre environnements de développement.</li>
 <li><strong><a href="https://github.com/affaan-m/agentshield/pull/123">AgentShield #123</a></strong> · Correction de la détection des fichiers <code>.mcp.json</code> à la racine des projets.</li>
 <li><strong><a href="https://github.com/AgriciDaniel/claude-seo/pull/285">Claude SEO #285</a></strong> · Le mainteneur a <a href="https://github.com/AgriciDaniel/claude-seo/pull/285#issuecomment-5623681972">repris le correctif JSON-LD en v2.3.0</a> en conservant l’attribution.</li></ul><p><strong>Référencements</strong> · <a href="https://github.com/adriannovegil/awesome-observability/pull/114">Grafana LLMOps Forge</a> · <a href="https://github.com/hashgraph-online/awesome-ai-plugins/pull/1814">Claude, Inc.</a> · <a href="https://github.com/punkpeye/awesome-mcp-servers/pull/10642">FTP Deploy MCP</a></p>
@@ -442,8 +443,8 @@
 <a href="https://github.com/alebgl77/alebgl77/blob/main/case-studies/assistant-documentaire.fr.md">Lire l’étude de cas</a></div>
 </article>
 <ul class="proof-grid">
-<li><h3><a href="https://github.com/google/agentmesh/issues/1081#issuecomment-7692827236">Google Agent Mesh × Hermes</a></h3><p>CRM simulé sur deux machines. Le système autorise la lecture et bloque l’écriture.</p><p class="note">Le test appelle directement les outils Hermes, sans modèle. Le CRM tourne sur une deuxième machine Windows. Le maillage reste sur une seule machine.</p></li>
-<li><h3><a href="https://github.com/anthropics/skills/discussions/2376">Anthropic Skills</a></h3><p>Comparaison de deux configurations sur 64 requêtes. 18 nouveaux déclenchements corrects et 6 perdus.</p><p class="note">Chaque configuration a été testée une fois par requête. Plusieurs paramètres ont changé, ce qui empêche d’isoler l’effet de la reformulation.</p></li>
+<li><h3><a href="https://github.com/google/agentmesh/issues/1081#issuecomment-7692827236">Google Agent Mesh × Hermes</a></h3><p>CRM simulé sur deux machines. Le système autorise la lecture et bloque l’écriture.</p><p class="note">Le test appelle directement les outils Hermes, sans modèle. Le CRM tourne sur une deuxième machine Windows. Le maillage reste sur une seule machine. L’<a href="https://github.com/google/agentmesh/pull/1123">exemple local</a> vérifie que le contact reste inchangé après le refus.</p></li>
+<li><h3><a href="https://github.com/anthropics/skills/discussions/2376">Anthropic Skills</a></h3><p>J’ai testé 64 requêtes dans deux configurations. <a href="https://github.com/anthropics/skills/discussions/2376#discussioncomment-20748186">Certaines traces s’arrêtent trop tôt</a> pour conclure qu’une configuration est meilleure.</p><p class="note">Chaque configuration a été testée une fois par requête. Plusieurs paramètres ont changé, ce qui empêche d’isoler l’effet de la reformulation.</p></li>
 </ul>
 <details><summary>Revues techniques, mesures et travaux en cours</summary>
 <ul class="list"><li><strong><a href="https://github.com/microsoft/agent-governance-toolkit/issues/4363#issuecomment-7749200663">Microsoft Agent Governance Toolkit</a></strong> · Vérification de la ressource affichée lors de l’approbation d’une action.</li>
@@ -452,8 +453,6 @@
 <li><strong><a href="https://github.com/luk3skyw4lker/mcp-toolbox/pull/1">MCP Toolbox · OTLP</a></strong> · Mes tests sur la limite de 200 points par requête ont été intégrés au fork d’un contributeur.</li></ul>
 <h3>Pull requests ouvertes</h3>
 <ul class="list"><li><strong><a href="https://github.com/googleapis/mcp-toolbox/pull/4851">Google MCP Toolbox</a></strong> · Mes tests figurent dans la PR #4851. L’auteur <a href="https://github.com/googleapis/mcp-toolbox/pull/4855">me crédite aussi pour le diagnostic d’un test instable</a> dans la PR #4855.</li>
-<li><strong><a href="https://github.com/open-telemetry/opentelemetry-python-genai/pull/1298">OpenTelemetry Python GenAI #1298</a></strong> · Tracer la consommation lors des lectures successives sans recompter les tokens.</li>
-<li><strong><a href="https://github.com/open-telemetry/semantic-conventions-conformance/pull/696">OpenTelemetry #696</a></strong> · Adapter les contrôles de consommation aux réponses entièrement servies par le cache.</li>
 <li><strong><a href="https://github.com/vllm-project/vllm/pull/69268">vLLM #69268</a></strong> · Préserver les balises de raisonnement écrites littéralement dans les réponses de Ripple.</li></ul>
 </details>
 </section>
@@ -513,6 +512,6 @@
 <ul class="chips" aria-label="Profils"><li><a href="https://beguel.com/" rel="me">beguel.com</a></li><li><a href="https://www.linkedin.com/in/beguel/" rel="me">LinkedIn</a></li><li><a href="https://www.malt.fr/profile/alexandrebeguel" rel="me">Malt</a></li><li><a href="https://github.com/alebgl77" rel="me">GitHub</a></li></ul>
 </div></section>
 </div></main>
-<footer><div class="wrap"><p>Alexandre Beguel · Architecte IA et data · Mise à jour le <time datetime="2026-12-22">22 décembre 2026</time></p></div></footer>
+<footer><div class="wrap"><p>Alexandre Beguel · Architecte IA et data · Mise à jour le <time datetime="2026-12-27">27 décembre 2026</time></p></div></footer>
 </body>
 </html>
