@@ -48,7 +48,7 @@
       "name": "Alexandre Beguel · AI & Data Architect",
       "inLanguage": "en",
       "dateCreated": "2026-10-21",
-      "dateModified": "2026-12-27",
+      "dateModified": "2026-12-28",
       "mainEntity": {
         "@id": "https://alebgl77.github.io/#person"
       },
@@ -407,7 +407,7 @@
 <div class="hero-copy">
 <p class="role">Paris, France · 20 years in IT and data</p>
 <h1 id="h-name"><span class="vh">Alexandre Beguel · </span>AI &amp; Data<br>Architect</h1>
-<p class="intro">I advise technology leaders on AI architecture and build production systems with their teams.</p>
+<p class="intro">I help CTOs and engineering teams put AI agents into production and track what they access, what they change and what they cost.</p>
 <div class="actions">
 <a href="#projects">Explore projects</a>
 <a href="https://www.linkedin.com/in/beguel/" rel="me">Get in touch <span aria-hidden="true">↗</span></a>
@@ -419,17 +419,17 @@
 <div class="wrap rest">
 <nav class="jump" aria-label="On this page"><a href="#proof">Contributions</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#portfolio">Portfolio</a></nav>
 <section id="proof" class="proof" aria-labelledby="h-proof">
-<h2 id="h-proof">Selected open source contributions</h2>
+<h2 id="h-proof">Merged contributions</h2>
 <ul class="proof-grid">
-<li><h3><a href="https://github.com/open-telemetry/semantic-conventions-genai/pull/516">OpenTelemetry GenAI</a></h3><p>Helped define how to record token usage on retrieval and <a href="https://github.com/open-telemetry/opentelemetry-python-genai/pull/1298">implemented it in Python</a> without double counting in metrics.</p></li>
-<li><h3><a href="https://github.com/google/elephant-goldfish-model/pull/681">Google / Elephant Goldfish Model</a></h3><p>Tested how a purchasing agent handles an unknown shipping cost.</p></li>
-<li><h3><a href="https://github.com/langchain-ai/openwiki/pull/818">LangChain OpenWiki</a></h3><p>Added Mistral models without introducing a new dependency.</p></li>
-<li><h3><a href="https://github.com/grafana/plugin-tools/pull/2830">Grafana plugin-tools</a></h3><p>Updated the plugin template to Node.js 24 and <a href="https://github.com/grafana/plugin-tools/pull/2841">documented commit signing</a>.</p></li>
+<li><h3><a href="https://github.com/open-telemetry/semantic-conventions-genai/pull/516">OpenTelemetry GenAI</a></h3><p>I <a href="https://github.com/open-telemetry/opentelemetry-python-genai/pull/1298">implemented the convention in Python</a>. Each fetch records available token counts on its span without adding them to the metrics.</p><p class="note">The <a href="https://github.com/open-telemetry/semantic-conventions-genai/pull/864">polling example</a> measures <a href="https://github.com/open-telemetry/semantic-conventions-genai/pull/900">inference time</a> separately from each read.</p></li>
+<li><h3><a href="https://github.com/google/agentmesh/pull/1123">Google Agent Mesh</a></h3><p>Can a read-only agent update a CRM contact by calling a hidden tool directly? My test verifies both the logged denial and the unchanged record.</p><p class="note"><a href="https://github.com/google/agentmesh/issues/1081#issuecomment-7692827236">Separate test on two hosts</a> with a simulated CRM and no model.</p></li>
+<li><h3><a href="https://github.com/open-telemetry/semantic-conventions-conformance/pull/696">OpenTelemetry conformance</a></h3><p>I fixed a check that flagged missing token counts when a cache served the entire response. A prompt cache hit still requires token counts.</p></li>
+<li><h3><a href="https://github.com/google/elephant-goldfish-model/pull/681">Google · Elephant Goldfish Model</a></h3><p>Can a $99 keyboard ship within a $100 budget? I added a review case that requires a shipping quote before the agent can proceed.</p></li>
 </ul>
 <details><summary>Additional contributions and directory listings</summary>
-<ul class="list"><li><strong><a href="https://github.com/open-telemetry/semantic-conventions-conformance/pull/504">OpenTelemetry #504</a></strong> · Updated the test server to simulate a background response still in progress.</li>
-<li><strong><a href="https://github.com/open-telemetry/semantic-conventions-genai/pull/864">OpenTelemetry #864</a></strong> · Showed how to count one background inference across repeated reads. The <a href="https://github.com/open-telemetry/semantic-conventions-genai/pull/900">reference example</a> times the full inference separately from each read.</li>
-<li><strong><a href="https://github.com/open-telemetry/semantic-conventions-conformance/pull/696">OpenTelemetry #696</a></strong> · Fixed a conformance check that flagged missing token counts when the entire response came from cache.</li>
+<ul class="list"><li><strong><a href="https://github.com/langchain-ai/openwiki/pull/818">LangChain OpenWiki</a></strong> · Added Mistral models without introducing a new dependency.</li>
+<li><strong><a href="https://github.com/grafana/plugin-tools/pull/2830">Grafana plugin-tools</a></strong> · Updated the plugin template to Node.js 24 and <a href="https://github.com/grafana/plugin-tools/pull/2841">documented commit signing</a>.</li>
+<li><strong><a href="https://github.com/open-telemetry/semantic-conventions-conformance/pull/504">OpenTelemetry #504</a></strong> · Updated the test server to simulate a background response still in progress.</li>
 <li><strong><a href="https://github.com/LibreChat-AI/LibreChat/pull/15046">LibreChat #15046</a></strong> · Made agent instructions portable across development environments.</li>
 <li><strong><a href="https://github.com/affaan-m/agentshield/pull/123">AgentShield #123</a></strong> · Fixed detection of project-level <code>.mcp.json</code> files.</li>
 <li><strong><a href="https://github.com/AgriciDaniel/claude-seo/pull/285">Claude SEO #285</a></strong> · The maintainer <a href="https://github.com/AgriciDaniel/claude-seo/pull/285#issuecomment-5623681972">incorporated the JSON-LD fix into v2.3.0</a> with author credit.</li></ul><p><strong>Directory listings</strong> · <a href="https://github.com/adriannovegil/awesome-observability/pull/114">Grafana LLMOps Forge</a> · <a href="https://github.com/hashgraph-online/awesome-ai-plugins/pull/1814">Claude, Inc.</a> · <a href="https://github.com/punkpeye/awesome-mcp-servers/pull/10642">FTP Deploy MCP</a></p>
@@ -443,7 +443,7 @@
 <a href="https://github.com/alebgl77/alebgl77/blob/main/case-studies/document-assistant.md">Read the case study</a></div>
 </article>
 <ul class="proof-grid">
-<li><h3><a href="https://github.com/google/agentmesh/issues/1081#issuecomment-7692827236">Google Agent Mesh × Hermes</a></h3><p>Tested a simulated CRM across two hosts. The read succeeded and the mesh denied the write.</p><p class="note">I called the Hermes tool registry directly, without a model. The CRM ran on a second Windows host. The mesh itself ran on one host. The <a href="https://github.com/google/agentmesh/pull/1123">local example</a> checks that the contact stayed unchanged after the denied write.</p></li>
+<li><h3><a href="https://github.com/alebgl77/dsh-plugin-otel-genai">DeepSeek Harness plugin</a></h3><p>My plugin exports token counts and step duration by model and provider over OTLP. Prompts, replies and tool arguments stay out of the metrics.</p><p class="note"><a href="https://github.com/dshworks/awesome-dsh-plugins/blob/c04680aaaa2eb47dbeb9e035e5d9b230d8b02ecc/lists/usage-cost.md#L2171">Community plugin directory</a>.</p></li>
 <li><h3><a href="https://github.com/anthropics/skills/discussions/2376">Anthropic Skills</a></h3><p>I tested 64 requests in two configurations. <a href="https://github.com/anthropics/skills/discussions/2376#discussioncomment-20748186">Some traces ended early</a>, so the logs cannot establish which configuration works better.</p><p class="note">Each configuration ran once per request. Several settings changed, so the comparison cannot isolate the effect of wording.</p></li>
 </ul>
 <details><summary>Technical reviews, benchmarks and work in progress</summary>
@@ -512,6 +512,6 @@
 <ul class="chips" aria-label="Profiles"><li><a href="https://beguel.com/" rel="me">beguel.com</a></li><li><a href="https://www.linkedin.com/in/beguel/" rel="me">LinkedIn</a></li><li><a href="https://www.malt.fr/profile/alexandrebeguel" rel="me">Malt</a></li><li><a href="https://github.com/alebgl77" rel="me">GitHub</a></li></ul>
 </div></section>
 </div></main>
-<footer><div class="wrap"><p>Alexandre Beguel · AI &amp; Data Architect · Updated <time datetime="2026-12-27">27 December 2026</time></p></div></footer>
+<footer><div class="wrap"><p>Alexandre Beguel · AI &amp; Data Architect · Updated <time datetime="2026-12-28">28 December 2026</time></p></div></footer>
 </body>
 </html>
