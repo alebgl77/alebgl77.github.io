@@ -15,12 +15,13 @@ His work includes AI agents, retrieval, model evaluation, observability, governa
 
 ## Merged contributions
 
-- **[OpenTelemetry GenAI](https://github.com/open-telemetry/semantic-conventions-genai/pull/516)** · Helped define how to record token usage when retrieving asynchronous responses.
+- **[OpenTelemetry GenAI](https://github.com/open-telemetry/semantic-conventions-genai/pull/516)** · Helped define how to record token usage on retrieval and [implemented it in Python](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1298) without double counting in metrics.
 - **[Google / Elephant Goldfish Model](https://github.com/google/elephant-goldfish-model/pull/681)** · Tested how a purchasing agent handles an unknown shipping cost.
 - **[LangChain OpenWiki](https://github.com/langchain-ai/openwiki/pull/818)** · Added Mistral models without introducing a new dependency.
 - **[Grafana plugin-tools](https://github.com/grafana/plugin-tools/pull/2830)** · Updated the plugin template to Node.js 24 and [documented commit signing](https://github.com/grafana/plugin-tools/pull/2841).
 - **[OpenTelemetry #504](https://github.com/open-telemetry/semantic-conventions-conformance/pull/504)** · Updated the test server to simulate a background response still in progress.
-- **[OpenTelemetry #864](https://github.com/open-telemetry/semantic-conventions-genai/pull/864)** · Showed how to count one background inference across repeated reads.
+- **[OpenTelemetry #864](https://github.com/open-telemetry/semantic-conventions-genai/pull/864)** · Showed how to count one background inference across repeated reads. The [reference example](https://github.com/open-telemetry/semantic-conventions-genai/pull/900) times the full inference separately from each read.
+- **[OpenTelemetry #696](https://github.com/open-telemetry/semantic-conventions-conformance/pull/696)** · Fixed a conformance check that flagged missing token counts when the entire response came from cache.
 - **[LibreChat #15046](https://github.com/LibreChat-AI/LibreChat/pull/15046)** · Made agent instructions portable across development environments.
 - **[AgentShield #123](https://github.com/affaan-m/agentshield/pull/123)** · Fixed detection of project-level `.mcp.json` files.
 
@@ -34,9 +35,9 @@ His work includes AI agents, retrieval, model evaluation, observability, governa
 
 [Production case study](https://github.com/alebgl77/alebgl77/blob/main/case-studies/document-assistant.md) · I worked with IT to take an internal assistant from workshops to production in about two months. SharePoint permissions determine which documents can inform each answer. Grafana shows adoption and token usage by model.
 
-**[Google Agent Mesh × Hermes](https://github.com/google/agentmesh/issues/1081#issuecomment-7692827236)** · Tested a remote CRM on two hosts. The read succeeded and the mesh denied the write. I called the Hermes tool registry directly, without a model. The CRM ran on a second Windows host. The mesh itself ran on one host.
+**[Google Agent Mesh × Hermes](https://github.com/google/agentmesh/issues/1081#issuecomment-7692827236)** · Tested a simulated CRM across two hosts. The read succeeded and the mesh denied the write. I called the Hermes tool registry directly, without a model. The CRM ran on a second Windows host. The mesh itself ran on one host. The [local example](https://github.com/google/agentmesh/pull/1123) checks that the contact stayed unchanged after the denied write.
 
-**[Anthropic Skills](https://github.com/anthropics/skills/discussions/2376)** · Published a comparison of 64 paired prompts. The second configuration gained 18 matches and lost 6. Each configuration ran once per request. Several settings changed, so the comparison cannot isolate the effect of wording.
+**[Anthropic Skills](https://github.com/anthropics/skills/discussions/2376)** · I tested 64 requests in two configurations. [Some traces ended early](https://github.com/anthropics/skills/discussions/2376#discussioncomment-20748186), so the logs cannot establish which configuration works better.
 
 - **[Microsoft Agent Governance Toolkit](https://github.com/microsoft/agent-governance-toolkit/issues/4363#issuecomment-7749200663)** · Reviewed how the approval screen identifies the resource an agent will actually modify.
 - **[Hugging Face Transformers](https://github.com/huggingface/transformers/pull/49043#discussion_r4660684384)** · Reviewed cache consistency after partial rollback in speculative decoding.
@@ -46,8 +47,6 @@ His work includes AI agents, retrieval, model evaluation, observability, governa
 ## Open pull requests
 
 - **[Google MCP Toolbox](https://github.com/googleapis/mcp-toolbox/pull/4851)** · My tests are included in #4851. The author also [credited me for diagnosing a flaky test](https://github.com/googleapis/mcp-toolbox/pull/4855) in #4855.
-- **[OpenTelemetry Python GenAI #1298](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1298)** · Record usage on fetch spans without counting the same tokens again.
-- **[OpenTelemetry #696](https://github.com/open-telemetry/semantic-conventions-conformance/pull/696)** · Handle missing usage data when the cache serves a complete response.
 - **[vLLM #69268](https://github.com/vllm-project/vllm/pull/69268)** · Preserve literal reasoning tags in Ripple answers.
 
 ## Featured projects
